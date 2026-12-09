@@ -1,0 +1,12 @@
+#git commands
+--git config ---global username "username"
+                    ----for adding username
+             --- global user email  "user-email"
+                    ----for adding user email
+--git init -- for initializing git inside our folder
+--git status --for listing untracked files
+--git add. -- for adding untracked files to staged area
+-- git commit -m "commit message"
+                  -- for adding untracked files to staged area into local repository
+--git remote add origin "remote repository path"
+                    --for connecting local/repository with remote repository
